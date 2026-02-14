@@ -1,0 +1,1157 @@
+{
+  "Timestamp": "2026-02-14T03:39:13.104007Z",
+  "Alerts": [
+    {
+      "Message": "Temperature Warning: 127.80",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:12.994768Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 127.8024351189684,
+        "Timestamp": "2026-02-14T03:39:12.994148Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Warning: 40.59",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:12.894034Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 40.59388397057894,
+        "Timestamp": "2026-02-14T03:39:12.893258Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Pressure Warning: 43.16",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:12.792651Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 43.15947958108001,
+        "Timestamp": "2026-02-14T03:39:12.791958Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Pressure Critical: 49.39",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:12.691957Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 49.394665381695816,
+        "Timestamp": "2026-02-14T03:39:12.69071Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 123.09",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:12.691345Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 123.08941113037402,
+        "Timestamp": "2026-02-14T03:39:12.690709Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "RPM Critical: 8644.28",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:12.48853Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8644.277432895002,
+        "Timestamp": "2026-02-14T03:39:12.488419Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Pressure Critical: 51.31",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:12.185314Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 51.30859664798097,
+        "Timestamp": "2026-02-14T03:39:12.184536Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 120.62",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:12.083765Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 120.61863884822716,
+        "Timestamp": "2026-02-14T03:39:12.083226Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Warning: 42.20",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:11.577813Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 42.20275849657382,
+        "Timestamp": "2026-02-14T03:39:11.576968Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Pressure Warning: 42.25",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:11.273697Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 42.24748987456228,
+        "Timestamp": "2026-02-14T03:39:11.272882Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Critical: 146.63",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:11.173489Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 146.63216840927572,
+        "Timestamp": "2026-02-14T03:39:11.173061Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Critical: 47.71",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:11.072353Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 47.71434448359593,
+        "Timestamp": "2026-02-14T03:39:11.071845Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 122.45",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:11.07213Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 122.45358587835767,
+        "Timestamp": "2026-02-14T03:39:11.071845Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Warning: 42.13",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:10.971919Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 42.13264086919009,
+        "Timestamp": "2026-02-14T03:39:10.970641Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Critical: 144.37",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:10.971304Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 144.37039917244306,
+        "Timestamp": "2026-02-14T03:39:10.970641Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Warning: 41.68",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:10.66796Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 41.683074763714956,
+        "Timestamp": "2026-02-14T03:39:10.666759Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 127.69",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:10.667398Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 127.68784139089722,
+        "Timestamp": "2026-02-14T03:39:10.666758Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Temperature Critical: 149.50",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:10.566071Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 149.50134471654638,
+        "Timestamp": "2026-02-14T03:39:10.565355Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Warning: 42.04",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:10.464824Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 42.04126193730169,
+        "Timestamp": "2026-02-14T03:39:10.464037Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Pressure Warning: 44.16",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:08.749652Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 44.15947698397302,
+        "Timestamp": "2026-02-14T03:39:08.748868Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 122.02",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:08.547048Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 122.01804785289626,
+        "Timestamp": "2026-02-14T03:39:08.546533Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Temperature Critical: 148.41",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:08.44631Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 148.41023848262665,
+        "Timestamp": "2026-02-14T03:39:08.445739Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Critical: 49.27",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:08.345205Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 49.266619880187314,
+        "Timestamp": "2026-02-14T03:39:08.344421Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Pressure Critical: 58.27",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:08.244083Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 58.26603914531928,
+        "Timestamp": "2026-02-14T03:39:08.243147Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Pressure Critical: 48.58",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:08.14311Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 48.579403328039625,
+        "Timestamp": "2026-02-14T03:39:08.141858Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "RPM Warning: 8438.86",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:08.141937Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8438.86481821787,
+        "Timestamp": "2026-02-14T03:39:08.141836Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Temperature Warning: 130.39",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:08.041068Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 130.38885532992919,
+        "Timestamp": "2026-02-14T03:39:08.040559Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "RPM Critical: 8957.11",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:07.838067Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8957.107060500151,
+        "Timestamp": "2026-02-14T03:39:07.837952Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Pressure Warning: 40.73",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:07.537636Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 40.732195887686764,
+        "Timestamp": "2026-02-14T03:39:07.535834Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Critical: 143.39",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:07.536893Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 143.3863767055485,
+        "Timestamp": "2026-02-14T03:39:07.535833Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "RPM Warning: 8441.54",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:07.535937Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8441.540744567552,
+        "Timestamp": "2026-02-14T03:39:07.535811Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Pressure Warning: 44.71",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:07.435882Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 44.70528798192744,
+        "Timestamp": "2026-02-14T03:39:07.43512Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 138.96",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:07.132761Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 138.95736450741066,
+        "Timestamp": "2026-02-14T03:39:07.131765Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "RPM Warning: 8259.68",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:07.131851Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8259.675893862259,
+        "Timestamp": "2026-02-14T03:39:07.131745Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Pressure Warning: 44.76",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:06.930909Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 44.7573808252644,
+        "Timestamp": "2026-02-14T03:39:06.930148Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Critical: 142.95",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:06.829388Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 142.95437952606255,
+        "Timestamp": "2026-02-14T03:39:06.828856Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Temperature Warning: 126.42",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:06.728476Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 126.4198834602543,
+        "Timestamp": "2026-02-14T03:39:06.72756Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "RPM Critical: 8861.83",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:06.727646Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8861.833834856152,
+        "Timestamp": "2026-02-14T03:39:06.727541Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Pressure Critical: 47.28",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:06.526764Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 47.2759202785935,
+        "Timestamp": "2026-02-14T03:39:06.525993Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Pressure Warning: 42.16",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:06.223753Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 42.15510227216279,
+        "Timestamp": "2026-02-14T03:39:06.221919Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 138.49",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:06.222817Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 138.49304035165892,
+        "Timestamp": "2026-02-14T03:39:06.221918Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Temperature Critical: 171.19",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:06.122101Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 171.19303607842897,
+        "Timestamp": "2026-02-14T03:39:06.121073Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "RPM Warning: 8085.87",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:06.121181Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8085.868400052713,
+        "Timestamp": "2026-02-14T03:39:06.121054Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Temperature Warning: 136.57",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:06.020379Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 136.56990980374098,
+        "Timestamp": "2026-02-14T03:39:06.019792Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Critical: 46.01",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:05.919208Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 46.00505771869534,
+        "Timestamp": "2026-02-14T03:39:05.918482Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 123.77",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:05.817665Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 123.76827302228453,
+        "Timestamp": "2026-02-14T03:39:05.817151Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "RPM Critical: 8905.80",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:05.715963Z",
+      "SourcePoint": {
+        "SensorId": "RPM",
+        "Value": 8905.798079635148,
+        "Timestamp": "2026-02-14T03:39:05.715858Z",
+        "Type": 2
+      }
+    },
+    {
+      "Message": "Temperature Warning: 122.15",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:05.515237Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 122.15354250257579,
+        "Timestamp": "2026-02-14T03:39:05.514614Z",
+        "Type": 0
+      }
+    },
+    {
+      "Message": "Pressure Critical: 47.75",
+      "Severity": 2,
+      "Timestamp": "2026-02-14T03:39:05.312371Z",
+      "SourcePoint": {
+        "SensorId": "Pressure",
+        "Value": 47.75197912853138,
+        "Timestamp": "2026-02-14T03:39:05.311898Z",
+        "Type": 1
+      }
+    },
+    {
+      "Message": "Temperature Warning: 124.99",
+      "Severity": 1,
+      "Timestamp": "2026-02-14T03:39:05.111609Z",
+      "SourcePoint": {
+        "SensorId": "Temperature",
+        "Value": 124.99452306927402,
+        "Timestamp": "2026-02-14T03:39:05.111141Z",
+        "Type": 0
+      }
+    }
+  ],
+  "TelemetryHistory": [
+    {
+      "SensorId": "Pressure",
+      "Value": 48.579403328039625,
+      "Timestamp": "2026-02-14T03:39:08.141858Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 4891.402716986324,
+      "Timestamp": "2026-02-14T03:39:08.243128Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 74.32027106778015,
+      "Timestamp": "2026-02-14T03:39:08.243146Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 58.26603914531928,
+      "Timestamp": "2026-02-14T03:39:08.243147Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 3442.099938110901,
+      "Timestamp": "2026-02-14T03:39:08.344399Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 118.20566265817351,
+      "Timestamp": "2026-02-14T03:39:08.34442Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 49.266619880187314,
+      "Timestamp": "2026-02-14T03:39:08.344421Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 3393.045098976326,
+      "Timestamp": "2026-02-14T03:39:08.445718Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 148.41023848262665,
+      "Timestamp": "2026-02-14T03:39:08.445739Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 36.98952270031963,
+      "Timestamp": "2026-02-14T03:39:08.44574Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 4676.46635501952,
+      "Timestamp": "2026-02-14T03:39:08.546514Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 122.01804785289626,
+      "Timestamp": "2026-02-14T03:39:08.546533Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 39.58900047614385,
+      "Timestamp": "2026-02-14T03:39:08.546534Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 1573.835534074557,
+      "Timestamp": "2026-02-14T03:39:08.647561Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 111.93697487913676,
+      "Timestamp": "2026-02-14T03:39:08.647579Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 30.649611440997116,
+      "Timestamp": "2026-02-14T03:39:08.647579Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 3599.0182286608865,
+      "Timestamp": "2026-02-14T03:39:08.748847Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 104.35127672826599,
+      "Timestamp": "2026-02-14T03:39:08.748868Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 44.15947698397302,
+      "Timestamp": "2026-02-14T03:39:08.748868Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 7551.879671675324,
+      "Timestamp": "2026-02-14T03:39:10.362721Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 102.09766509613772,
+      "Timestamp": "2026-02-14T03:39:10.362725Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 20.12235222780916,
+      "Timestamp": "2026-02-14T03:39:10.362726Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 2934.6411153633376,
+      "Timestamp": "2026-02-14T03:39:10.464012Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 65.9969961489977,
+      "Timestamp": "2026-02-14T03:39:10.464036Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 42.04126193730169,
+      "Timestamp": "2026-02-14T03:39:10.464037Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 2214.164447592922,
+      "Timestamp": "2026-02-14T03:39:10.565334Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 149.50134471654638,
+      "Timestamp": "2026-02-14T03:39:10.565355Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 23.37081483332955,
+      "Timestamp": "2026-02-14T03:39:10.565356Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 2082.0169234957148,
+      "Timestamp": "2026-02-14T03:39:10.666735Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 127.68784139089722,
+      "Timestamp": "2026-02-14T03:39:10.666758Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 41.683074763714956,
+      "Timestamp": "2026-02-14T03:39:10.666759Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 3442.9479086022684,
+      "Timestamp": "2026-02-14T03:39:10.768005Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 69.48049877440396,
+      "Timestamp": "2026-02-14T03:39:10.768026Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 15.156387822676125,
+      "Timestamp": "2026-02-14T03:39:10.768026Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 4197.366008665652,
+      "Timestamp": "2026-02-14T03:39:10.869298Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 61.302677979994684,
+      "Timestamp": "2026-02-14T03:39:10.869321Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 16.70474860973078,
+      "Timestamp": "2026-02-14T03:39:10.869321Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 7355.325772450994,
+      "Timestamp": "2026-02-14T03:39:10.970619Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 144.37039917244306,
+      "Timestamp": "2026-02-14T03:39:10.970641Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 42.13264086919009,
+      "Timestamp": "2026-02-14T03:39:10.970641Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 7628.016628706227,
+      "Timestamp": "2026-02-14T03:39:11.071832Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 122.45358587835767,
+      "Timestamp": "2026-02-14T03:39:11.071845Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 47.71434448359593,
+      "Timestamp": "2026-02-14T03:39:11.071845Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 1906.3325978113728,
+      "Timestamp": "2026-02-14T03:39:11.173042Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 146.63216840927572,
+      "Timestamp": "2026-02-14T03:39:11.173061Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 24.147415340049754,
+      "Timestamp": "2026-02-14T03:39:11.173061Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 6065.1753953942925,
+      "Timestamp": "2026-02-14T03:39:11.272861Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 66.57448575698504,
+      "Timestamp": "2026-02-14T03:39:11.272881Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 42.24748987456228,
+      "Timestamp": "2026-02-14T03:39:11.272882Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 4379.396727456035,
+      "Timestamp": "2026-02-14T03:39:11.374215Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 109.95299833485643,
+      "Timestamp": "2026-02-14T03:39:11.374238Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 24.157080619733087,
+      "Timestamp": "2026-02-14T03:39:11.374239Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 3847.990606530855,
+      "Timestamp": "2026-02-14T03:39:11.475509Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 93.02747194649652,
+      "Timestamp": "2026-02-14T03:39:11.475529Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 32.19965444695241,
+      "Timestamp": "2026-02-14T03:39:11.475532Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 5681.654111419549,
+      "Timestamp": "2026-02-14T03:39:11.576947Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 91.81248956526767,
+      "Timestamp": "2026-02-14T03:39:11.576967Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 42.20275849657382,
+      "Timestamp": "2026-02-14T03:39:11.576968Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 1883.9921090103733,
+      "Timestamp": "2026-02-14T03:39:11.678215Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 116.6919756243577,
+      "Timestamp": "2026-02-14T03:39:11.678233Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 22.974063984835386,
+      "Timestamp": "2026-02-14T03:39:11.678233Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 2603.8184562242573,
+      "Timestamp": "2026-02-14T03:39:11.779485Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 119.39897788364729,
+      "Timestamp": "2026-02-14T03:39:11.779504Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 22.686678535056387,
+      "Timestamp": "2026-02-14T03:39:11.779505Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 2673.674172192561,
+      "Timestamp": "2026-02-14T03:39:11.880761Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 119.96739505377863,
+      "Timestamp": "2026-02-14T03:39:11.880783Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 38.62492596153589,
+      "Timestamp": "2026-02-14T03:39:11.880784Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 6248.132125225783,
+      "Timestamp": "2026-02-14T03:39:11.982069Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 68.09912063856964,
+      "Timestamp": "2026-02-14T03:39:11.98209Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 34.209346614450936,
+      "Timestamp": "2026-02-14T03:39:11.982091Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 2473.5403281314475,
+      "Timestamp": "2026-02-14T03:39:12.083206Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 120.61863884822716,
+      "Timestamp": "2026-02-14T03:39:12.083226Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 13.304847193573192,
+      "Timestamp": "2026-02-14T03:39:12.083227Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 7494.522737025477,
+      "Timestamp": "2026-02-14T03:39:12.184514Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 108.658504126416,
+      "Timestamp": "2026-02-14T03:39:12.184535Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 51.30859664798097,
+      "Timestamp": "2026-02-14T03:39:12.184536Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 5866.745440196489,
+      "Timestamp": "2026-02-14T03:39:12.28585Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 65.65627890511709,
+      "Timestamp": "2026-02-14T03:39:12.285871Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 36.023560290675334,
+      "Timestamp": "2026-02-14T03:39:12.285871Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 1709.8714677721052,
+      "Timestamp": "2026-02-14T03:39:12.387117Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 81.9914419466379,
+      "Timestamp": "2026-02-14T03:39:12.387138Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 12.260356305438478,
+      "Timestamp": "2026-02-14T03:39:12.387139Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 8644.277432895002,
+      "Timestamp": "2026-02-14T03:39:12.488419Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 99.57998417840875,
+      "Timestamp": "2026-02-14T03:39:12.488441Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 33.48542076335856,
+      "Timestamp": "2026-02-14T03:39:12.488442Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 7457.856693355592,
+      "Timestamp": "2026-02-14T03:39:12.589384Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 101.53047527740031,
+      "Timestamp": "2026-02-14T03:39:12.589407Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 29.05300505938101,
+      "Timestamp": "2026-02-14T03:39:12.589408Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 4471.375965747794,
+      "Timestamp": "2026-02-14T03:39:12.690689Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 123.08941113037402,
+      "Timestamp": "2026-02-14T03:39:12.690709Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 49.394665381695816,
+      "Timestamp": "2026-02-14T03:39:12.69071Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 6244.1124355602105,
+      "Timestamp": "2026-02-14T03:39:12.791941Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 106.85089246258148,
+      "Timestamp": "2026-02-14T03:39:12.791958Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 43.15947958108001,
+      "Timestamp": "2026-02-14T03:39:12.791958Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 6261.665634363228,
+      "Timestamp": "2026-02-14T03:39:12.893238Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 73.84770188693012,
+      "Timestamp": "2026-02-14T03:39:12.893257Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 40.59388397057894,
+      "Timestamp": "2026-02-14T03:39:12.893258Z",
+      "Type": 1
+    },
+    {
+      "SensorId": "RPM",
+      "Value": 3699.8725376382226,
+      "Timestamp": "2026-02-14T03:39:12.994126Z",
+      "Type": 2
+    },
+    {
+      "SensorId": "Temperature",
+      "Value": 127.8024351189684,
+      "Timestamp": "2026-02-14T03:39:12.994148Z",
+      "Type": 0
+    },
+    {
+      "SensorId": "Pressure",
+      "Value": 35.56979297076431,
+      "Timestamp": "2026-02-14T03:39:12.994148Z",
+      "Type": 1
+    }
+  ]
+}

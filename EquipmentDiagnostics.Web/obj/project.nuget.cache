@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "15KiWOxUZ8U=",
+  "success": true,
+  "projectFilePath": "/Users/koushik/Desktop/applied materials/EquipmentDiagnostics/EquipmentDiagnostics.Web/EquipmentDiagnostics.Web.csproj",
+  "expectedPackageFiles": [
+    "/Users/koushik/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.3/microsoft.aspnetcore.app.internal.assets.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

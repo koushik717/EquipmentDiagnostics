@@ -1,0 +1,155 @@
+@page "/"
+@using EquipmentDiagnostics.Core
+@inject ITelemetryIngestionService IngestionService
+@inject ITelemetrySimulator Simulator
+@inject SnapshotManager SnapshotManager
+@implements IDisposable
+
+<PageTitle>Equipment Dashboard</PageTitle>
+
+<div class="container-fluid">
+    <div class="row mb-4">
+        <div class="col-12 d-flex justify-content-between align-items-center">
+            <h1>Equipment Status Monitor</h1>
+            <div>
+                <button class="btn btn-success me-2" @onclick="StartSimulation">Start Simulation</button>
+                <button class="btn btn-warning me-2" @onclick="StopSimulation">Stop Simulation</button>
+                <button class="btn btn-primary" @onclick="ExportSnapshot">Export Snapshot</button>
+            </div>
+        </div>
+    </div>
+    
+    @if (!string.IsNullOrEmpty(StatusMessage))
+    {
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            @StatusMessage
+            <button type="button" class="btn-close" @onclick="() => StatusMessage = null"></button>
+        </div>
+    }
+
+    <div class="row mb-4">
+        <!-- RPM Card -->
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">RPM</h5>
+                    <p class="display-4 fw-bold text-primary">@Rpm.ToString("N0")</p>
+                </div>
+            </div>
+        </div>
+        <!-- Temperature Card -->
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">Temperature (C)</h5>
+                    <p class="display-4 fw-bold text-danger">@Temperature.ToString("N1")</p>
+                </div>
+            </div>
+        </div>
+        <!-- Pressure Card -->
+        <div class="col-md-4">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">Pressure (PSI)</h5>
+                    <p class="display-4 fw-bold text-success">@Pressure.ToString("N1")</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <h3>Recent Alerts</h3>
+            <div class="table-responsive" style="max-height: 400px; overflow-y: auto;">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark sticky-top">
+                        <tr>
+                            <th>Time</th>
+                            <th>Severity</th>
+                            <th>Message</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var alert in Alerts)
+                        {
+                            <tr class="@GetAlertClass(alert.Severity)">
+                                <td>@alert.Timestamp.ToString("HH:mm:ss")</td>
+                                <td>@alert.Severity</td>
+                                <td>@alert.Message</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private double Rpm;
+    private double Temperature;
+    private double Pressure;
+    private string? StatusMessage;
+    private List<Alert> Alerts = new();
+
+    protected override void OnInitialized()
+    {
+        IngestionService.PointProcessed += OnPointProcessed;
+        IngestionService.AlertRaised += OnAlertRaised;
+    }
+
+    private void StartSimulation() => IngestionService.Start();
+    private void StopSimulation() => IngestionService.Stop();
+
+    private async Task ExportSnapshot()
+    {
+        try
+        {
+            var filename = $"snapshot_{DateTime.Now:yyyyMMdd_HHmmss}.json";
+            var history = IngestionService.GetSnapshot(100);
+            await SnapshotManager.SaveSnapshotAsync(filename, history, Alerts);
+            StatusMessage = $"Snapshot exported to {filename}";
+        }
+        catch (Exception ex)
+        {
+            StatusMessage = $"Error: {ex.Message}";
+        }
+    }
+
+    private void OnPointProcessed(object? sender, TelemetryPoint point)
+    {
+        InvokeAsync(() =>
+        {
+            switch (point.Type)
+            {
+                case TelemetryType.RPM: Rpm = point.Value; break;
+                case TelemetryType.Temperature: Temperature = point.Value; break;
+                case TelemetryType.Pressure: Pressure = point.Value; break;
+            }
+            StateHasChanged();
+        });
+    }
+
+    private void OnAlertRaised(object? sender, Alert alert)
+    {
+        InvokeAsync(() =>
+        {
+            Alerts.Insert(0, alert);
+            if (Alerts.Count > 50) Alerts.RemoveAt(Alerts.Count - 1);
+            StateHasChanged();
+        });
+    }
+
+    private string GetAlertClass(AlertSeverity severity) => severity switch
+    {
+        AlertSeverity.Critical => "table-danger",
+        AlertSeverity.Warning => "table-warning",
+        _ => ""
+    };
+
+    public void Dispose()
+    {
+        IngestionService.PointProcessed -= OnPointProcessed;
+        IngestionService.AlertRaised -= OnAlertRaised;
+    }
+}

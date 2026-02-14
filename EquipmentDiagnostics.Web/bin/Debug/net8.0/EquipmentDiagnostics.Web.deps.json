@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EquipmentDiagnostics.Web/1.0.0": {
+        "dependencies": {
+          "EquipmentDiagnostics.Core": "1.0.0"
+        },
+        "runtime": {
+          "EquipmentDiagnostics.Web.dll": {}
+        }
+      },
+      "EquipmentDiagnostics.Core/1.0.0": {
+        "runtime": {
+          "EquipmentDiagnostics.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EquipmentDiagnostics.Web/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EquipmentDiagnostics.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
